@@ -61,15 +61,18 @@ Pick the single most important concept from the lecture. Explain it as if to a c
 ## 5. Problem Set Work
 
 **Problems attempted:**
-- [ ] Problem 1: [name]
-- [ ] Problem 2: [name]
-- [ ] Problem 3: [name]
+- [X] Problem 1: [Fuel Gauge]
+- [X] Problem 2: [Felipe’s Taqueria]
+- [X] Problem 3: [Grocery List]
+- [X] Problem 4: [Outdated]
 
 **Got stuck on:**
--
+- 
+- 
 
 **How I got unstuck (own work / asked Claude for concept / checked docs):**
--
+- 
+- 
 
 ---
 
@@ -95,21 +98,22 @@ Short and honest. This becomes your personalized study guide over time.
 
 Answer without looking at notes:
 
-- [ ] Can I explain the main concept aloud in one sentence?
-- [ ] Can I write a simple code example of this concept from memory?
-- [ ] Do I know when I would use this vs. something similar?
-- [ ] Is there anything I'm still fuzzy on? → If yes, list it:
-    -
-
+- [X] Can I explain the main concept aloud in one sentence?
+- [X] Can I write a simple code example of this concept from memory?
+- [X] Do I know when I would use this vs. something similar?
+- [X] Is there anything I'm still fuzzy on? → If yes, list it:
+    - 
+    - 
+    - 
 ---
 
 ## 8. Send to Claude for Review
 
 Before posting to Claude, make sure you have:
-- [ ] Your gap-fill notes (Section 3)
-- [ ] Your Feynman explanation (Section 4)
-- [ ] Your problem set code (paste into chat)
-- [ ] Your fuzzy points (Section 7)
+- [X] Your gap-fill notes (Section 3)
+- [X] Your Feynman explanation (Section 4)
+- [X] Your problem set code (paste into chat)
+- [X] Your fuzzy points (Section 7)
 
 **Prompt to use:**
 
